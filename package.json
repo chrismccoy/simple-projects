@@ -1,0 +1,12 @@
+{
+  "name": "simple-projects",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --watch",
+    "build": "tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.1"
+  }
+}
